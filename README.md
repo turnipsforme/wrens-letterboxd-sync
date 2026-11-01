@@ -2,7 +2,7 @@
 
 Sync your Letterboxd RSS watches into Obsidian, one note per movie.
 
-![A sample movie note created by Letterboxd Sync](assets/letterboxd-sync.png)
+![A sample movie note created by Letterboxd Sync](assets/letterboxd-sync.gif)
 
 *Mockup with sample data.*
 
