@@ -1,6 +1,10 @@
 # Letterboxd Sync
 
-Obsidian plugin to sync Letterboxd RSS watches into one note per movie.
+Sync your Letterboxd RSS watches into Obsidian, one note per movie.
+
+![A sample movie note created by Letterboxd Sync](assets/letterboxd-sync.png)
+
+*Mockup with sample data.*
 
 ## Install
 

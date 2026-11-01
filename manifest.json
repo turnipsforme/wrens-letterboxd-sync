@@ -3,7 +3,7 @@
   "name": "Letterboxd Sync",
   "version": "0.1.7",
   "minAppVersion": "1.5.0",
-  "description": "Sync Letterboxd RSS watches into one note per movie.",
+  "description": "Sync Letterboxd watches into one note per movie.",
   "author": "Wren",
   "isDesktopOnly": false
 }
